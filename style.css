@@ -1,0 +1,176 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.login-page {
+    background: url("background.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 30px 40px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Login Heading */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    width: 100%;
+    background: #667eea;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+
+/* ===================================
+   INDEX PAGE
+=================================== */
+.index-page {
+    min-height: 100vh;
+    padding: 40px;
+
+    background: linear-gradient(
+        135deg,
+        #1f2a52,
+        #2c3e75,
+        #3f51a1
+    );
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Big Dashboard Title */
+.main-title {
+    font-size: 55px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+    color:white;
+}
+
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #ffd369;
+}
+/* ===============================
+   DASHBOARD CONTAINER
+================================= */
+.dashboard-container {
+    width: 85%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* Welcome pavani text */
+ttable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background: rgba(255,255,255,0.2);
+}
+
+tr {
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.08);
+}
+/* Top links */
+.top-links {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.top-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 0 10px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 8px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.top-btn:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+.logout {
+    background: rgba(255,0,0,0.3);
+}
+
+.logout:hover {
+    background: rgba(255,0,0,0.6);
+}
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    resize: none;
+    min-height: 100px;
+}
